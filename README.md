@@ -1,6 +1,6 @@
 # Inspection Records Finder
 
-Aplicación web desarrollada en **Python** y **Streamlit** para la indexación, consulta rápida, visualización y exportación automatizada de registros de inspección de calidad mediante **SQLite**.
+Diseñe una aplicación web desarrollada en **Python** y **Streamlit** para la indexación, consulta rápida, visualización y exportación automatizada de reportes de calidad mediante **SQLite**.
 
 ## Características principales
 
@@ -31,7 +31,7 @@ inspection-records-finder/
     └── exportador.py    # Generación de reportes en Excel
 ```
 
-## Instalación y ejecución local
+## Instala y ejecuta:
 
 1. Clona este repositorio:
    ```bash
